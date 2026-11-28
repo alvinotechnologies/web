@@ -36,7 +36,7 @@ export default function ContactForm() {
       formRef.current.reset();
     } catch (err: unknown) {
       console.error("EmailJS error:", err);
-      setError("Something went wrong. Please try emailing us directly at alvinotechnologies@gmail.com");
+      setError("Something went wrong. Please try emailing us directly at inquibtech@gmail.com");
       setStatus("error");
     }
   }

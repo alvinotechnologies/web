@@ -70,8 +70,8 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <p className="text-xs font-bold text-blue-600 uppercase tracking-widest mb-1">Email</p>
-                  <a href="mailto:alvinotechnologies@gmail.com" className="text-sm font-semibold text-gray-900 hover:text-blue-600 transition-colors">
-                    alvinotechnologies@gmail.com
+                  <a href="mailto:inquibtech@gmail.com" className="text-sm font-semibold text-gray-900 hover:text-blue-600 transition-colors">
+                    inquibtech@gmail.com
                   </a>
                 </div>
                 <div>
@@ -145,7 +145,7 @@ export default function ContactPage() {
           </div>
           <div className="mt-10 text-center">
             <p className="text-sm text-gray-500">Have a different question?</p>
-            <a href="mailto:alvinotechnologies@gmail.com"
+            <a href="mailto:inquibtech@gmail.com"
               className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-blue-600 hover:text-blue-700 transition-colors">
               Email us directly →
             </a>
