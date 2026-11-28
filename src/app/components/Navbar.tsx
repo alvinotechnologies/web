@@ -41,7 +41,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/" className="flex items-center shrink-0" aria-label="Go to Inquib home">
           <Image
-            src="/web.jpeg"
+            src="/nav.png"
             alt="Inquib"
             width={180}
             height={60}
