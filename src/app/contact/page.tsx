@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact — Alvino Technologies",
-  description: "Get in touch with Alvino Technologies. Tell us about your business and your requirements and we will get back to you promptly.",
+  title: "Contact — Inquib",
+  description: "Get in touch with Inquib. Tell us about your business and your requirements and we will get back to you promptly.",
 };
 
 const faqs = [

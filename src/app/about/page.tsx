@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About — Alvino Technologies",
-  description: "Learn about Alvino Technologies — our mission to make practical technology accessible to small and medium-sized businesses, and how we work with clients.",
+  title: "About — Inquib",
+  description: "Learn about Inquib — our mission to make practical technology accessible to small and medium-sized businesses, and how we work with clients.",
 };
 
 const values = [
@@ -58,7 +58,7 @@ export default function AboutPage() {
           style={{ background: "radial-gradient(ellipse at 80% 50%, rgba(0,68,187,0.06) 0%, transparent 60%)" }} />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-12 lg:grid-cols-2 items-center">
           <div>
-            <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-4">About Alvino Technologies</p>
+            <p className="text-xs font-bold tracking-[0.3em] text-blue-600 uppercase mb-4">About Inquib</p>
             <h1 className="text-4xl font-extrabold text-gray-900 sm:text-5xl lg:text-6xl leading-tight">
               A Technology Partner
               <span className="block bg-gradient-to-r from-blue-700 to-blue-500 bg-clip-text text-transparent">
@@ -66,7 +66,7 @@ export default function AboutPage() {
               </span>
             </h1>
             <p className="mt-6 text-lg text-gray-500 leading-relaxed">
-              Alvino Technologies is a technology services company helping small and medium-sized businesses
+              Inquib is a technology services company helping small and medium-sized businesses
               improve their digital presence, streamline their operations, and grow through practical
               technology solutions.
             </p>
@@ -92,7 +92,7 @@ export default function AboutPage() {
               style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
               <div aria-hidden className="absolute inset-0 opacity-10"
                 style={{ backgroundImage: "radial-gradient(circle at 30% 30%, white 1px, transparent 1px)", backgroundSize: "28px 28px" }} />
-              <Image src="/logo.jpeg" alt="Alvino Technologies" width={180} height={180} className="object-contain relative z-10" />
+              <Image src="/logo.jpeg" alt="Inquib" width={180} height={180} className="object-contain relative z-10" />
             </div>
           </div>
         </div>

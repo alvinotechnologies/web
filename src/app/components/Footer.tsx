@@ -69,14 +69,14 @@ export default function Footer() {
             <Link href="/" className="inline-block mb-6">
               <Image
                 src="/web.jpeg"
-                alt="Alvino Technologies"
+                alt="Inquib"
                 width={150}
                 height={50}
                 className="h-12 w-auto object-contain"
               />
             </Link>
             <p className="text-sm leading-relaxed text-gray-500 max-w-xs">
-              Alvino Technologies helps small and medium-sized businesses improve their digital presence,
+              Inquib helps small and medium-sized businesses improve their digital presence,
               simplify operations, and grow through practical technology solutions.
             </p>
 
@@ -140,7 +140,7 @@ export default function Footer() {
         {/* ── Bottom bar ── */}
         <div className="pt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
           <p className="text-xs text-gray-400">
-            © <FooterYear /> Alvino Technologies. All rights reserved.
+            © <FooterYear /> Inquib. All rights reserved.
           </p>
           <div className="flex items-center gap-1 text-xs text-gray-400">
             <span className="h-1 w-1 rounded-full bg-blue-500 inline-block" />
