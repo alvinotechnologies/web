@@ -98,10 +98,10 @@ export default function HeroSlider() {
         </p>
 
         {/* CTAs */}
-        <div className="mt-6 sm:mt-8 flex flex-col xs:flex-row flex-wrap gap-3">
+        <div className="mt-6 sm:mt-8 flex flex-row flex-wrap gap-3">
           <Link
             href={slide.primary.href}
-            className="group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 sm:px-7 sm:py-3.5 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
+            className="group inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 sm:px-7 sm:py-3.5 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
             style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}
           >
             {slide.primary.label}
@@ -109,7 +109,7 @@ export default function HeroSlider() {
           </Link>
           <Link
             href={slide.secondary.href}
-            className="group inline-flex items-center justify-center gap-2 rounded-full border border-gray-300 px-6 py-3 sm:px-7 sm:py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600"
+            className="group inline-flex items-center justify-center gap-2 rounded-full border border-gray-300 px-5 py-2.5 sm:px-7 sm:py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600"
           >
             {slide.secondary.label}
             <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
