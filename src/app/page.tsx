@@ -211,7 +211,7 @@ export default function Home() {
           aria-hidden
         />
 
-        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28 pb-12 sm:pb-16 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center w-full">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-28 sm:pt-32 pb-16 sm:pb-20 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center w-full">
 
           {/* Left copy — sliding hero */}
           <div className="flex flex-col">
@@ -472,7 +472,7 @@ export default function Home() {
               style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}>
               <div aria-hidden className="absolute inset-0 opacity-10"
                 style={{ backgroundImage: "radial-gradient(circle at 30% 30%, white 1px, transparent 1px)", backgroundSize: "28px 28px" }} />
-              <Image src="/logo.jpeg" alt="Inquib" width={200} height={200} className="object-contain relative z-10 w-36 sm:w-48 h-auto" />
+              <Image src="/logo.png" alt="Inquib" width={200} height={200} className="object-contain relative z-10 w-36 sm:w-48 h-auto" />
             </div>
             <div className="absolute -bottom-5 -right-5 h-24 w-24 rounded-2xl opacity-20 hidden sm:block"
               style={{ background: "linear-gradient(135deg,#0099ff,#0044bb)" }} />

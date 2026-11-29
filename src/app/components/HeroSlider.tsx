@@ -55,7 +55,6 @@ export default function HeroSlider() {
   const [current, setCurrent] = useState(0);
   const [animating, setAnimating] = useState(false);
 
-  /* Auto-advance every 5 seconds */
   useEffect(() => {
     const timer = setInterval(() => goTo((current + 1) % slides.length), 5000);
     return () => clearInterval(timer);
@@ -73,37 +72,36 @@ export default function HeroSlider() {
   const slide = slides[current];
 
   return (
-    <div className="flex flex-col h-full">
+    <div className="flex flex-col w-full">
+
       {/* Sliding content */}
       <div
-        className={`flex flex-col transition-all duration-350 ${
-          animating ? "opacity-0 translate-y-4" : "opacity-100 translate-y-0"
-        }`}
         style={{ transition: "opacity 350ms ease, transform 350ms ease" }}
+        className={animating ? "opacity-0 translate-y-3" : "opacity-100 translate-y-0"}
       >
-        {/* Eyebrow */}
-        <span className="inline-flex items-center self-start gap-1.5 rounded-full border border-gray-300 bg-white/80 backdrop-blur-sm px-4 py-1.5 text-[11px] sm:text-xs font-bold text-gray-600 mb-6 whitespace-nowrap">
+        {/* Eyebrow — wraps on small screens instead of overflowing */}
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-gray-300 bg-white/80 backdrop-blur-sm px-3 py-1.5 text-[11px] sm:text-xs font-bold text-gray-600 mb-5 leading-snug">
           {slide.eyebrow}
         </span>
 
         {/* Heading */}
-        <h1 className="text-[2rem] font-extrabold leading-[1.12] text-gray-900 sm:text-5xl lg:text-[3.8rem]">
+        <h1 className="text-[1.75rem] font-extrabold leading-[1.15] text-gray-900 sm:text-4xl lg:text-[3.6rem]">
           {slide.heading}
         </h1>
 
         {/* Body */}
-        <p className="mt-5 text-base sm:text-lg leading-relaxed text-gray-600">
+        <p className="mt-4 text-sm sm:text-base lg:text-lg leading-relaxed text-gray-600">
           {slide.body}
         </p>
-        <p className="mt-3 text-sm leading-relaxed text-gray-500">
+        <p className="mt-2 text-xs sm:text-sm leading-relaxed text-gray-500">
           {slide.sub}
         </p>
 
         {/* CTAs */}
-        <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4">
+        <div className="mt-6 sm:mt-8 flex flex-col xs:flex-row flex-wrap gap-3">
           <Link
             href={slide.primary.href}
-            className="group inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl w-full sm:w-auto"
+            className="group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 sm:px-7 sm:py-3.5 text-sm font-bold text-white shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
             style={{ background: "linear-gradient(135deg,#0044bb,#0099ff)" }}
           >
             {slide.primary.label}
@@ -111,7 +109,7 @@ export default function HeroSlider() {
           </Link>
           <Link
             href={slide.secondary.href}
-            className="group inline-flex items-center justify-center gap-2 rounded-full border border-gray-300 px-7 py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600 w-full sm:w-auto"
+            className="group inline-flex items-center justify-center gap-2 rounded-full border border-gray-300 px-6 py-3 sm:px-7 sm:py-3.5 text-sm font-semibold text-gray-700 transition-all duration-200 hover:border-blue-300 hover:text-blue-600"
           >
             {slide.secondary.label}
             <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
@@ -119,9 +117,9 @@ export default function HeroSlider() {
         </div>
 
         {/* Mobile service pills */}
-        <div className="mt-8 lg:hidden flex flex-wrap gap-2">
-          {["Websites","Web Apps","Mobile","Automation","E-commerce","Consulting"].map(l => (
-            <span key={l} className="inline-flex items-center rounded-full bg-blue-50 px-4 py-1.5 text-xs font-semibold text-blue-600">
+        <div className="mt-6 lg:hidden flex flex-wrap gap-2">
+          {["Websites","Software","E-commerce","Marketing","Consulting","Apps"].map(l => (
+            <span key={l} className="inline-flex items-center rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-600">
               {l}
             </span>
           ))}
@@ -129,7 +127,7 @@ export default function HeroSlider() {
       </div>
 
       {/* Dot indicators */}
-      <div className="mt-10 flex items-center gap-3">
+      <div className="mt-8 sm:mt-10 flex items-center gap-3">
         {slides.map((_, i) => (
           <button
             key={i}
@@ -137,24 +135,24 @@ export default function HeroSlider() {
             aria-label={`Go to slide ${i + 1}`}
             className={`rounded-full transition-all duration-300 ${
               i === current
-                ? "w-8 h-2.5 bg-blue-600"
-                : "w-2.5 h-2.5 bg-gray-300 hover:bg-blue-300"
+                ? "w-7 h-2 bg-blue-600"
+                : "w-2 h-2 bg-gray-300 hover:bg-blue-300"
             }`}
           />
         ))}
 
         {/* Progress bar */}
-        <div className="ml-2 flex-1 max-w-[80px] h-0.5 bg-gray-200 rounded-full overflow-hidden">
+        <div className="ml-2 flex-1 max-w-[72px] h-0.5 bg-gray-200 rounded-full overflow-hidden">
           <div
             key={current}
             className="h-full bg-blue-500 rounded-full"
-            style={{ animation: "progress 5s linear forwards" }}
+            style={{ animation: "heroProgress 5s linear forwards" }}
           />
         </div>
       </div>
 
       <style>{`
-        @keyframes progress {
+        @keyframes heroProgress {
           from { width: 0% }
           to   { width: 100% }
         }
